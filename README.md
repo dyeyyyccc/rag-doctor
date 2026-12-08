@@ -4,7 +4,9 @@
 
 **Your RAG got worse. Rag Doctor finds out why, shows the step that broke, and tests the fix.**
 
-An agent built with [eve](https://eve.dev) for the eve Builder Challenge. It runs in a [web chat](#web-chat), in [Slack](#use-it-from-slack) and in the terminal. A deployed copy is at [rag-doctor-ten.vercel.app](https://rag-doctor-ten.vercel.app), behind a shared login.
+Rag Doctor is for engineers who run a retrieval-augmented generation (RAG) pipeline and need to find out why a deploy made it worse. It is an agent built with [eve](https://eve.dev) for the eve Builder Challenge. It runs in a [web chat](#web-chat), in [Slack](#use-it-from-slack) and in the terminal.
+
+**Live demo:** [rag-doctor-ten.vercel.app](https://rag-doctor-ten.vercel.app). The demo asks for a shared login (username `demo`), so it is not open to the public. The screenshots below show it working. To run it yourself, see [Try it](#try-it).
 
 ![Rag Doctor diagnosing a live RAG service in the web chat: it runs the pipeline with the old and the new settings, compares the runs, reads three rows and inspects their traces](docs/screenshots/web-chat-live-pipeline.png)
 
